@@ -1,0 +1,13 @@
+{
+  "name": "gramathu-kalam",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "mkdir -p dist && cp -r index.html 404.html robots.txt styles.css app.js assets dist/"
+  },
+  "dependencies": {
+    "@netlify/database": "^2.0.4",
+    "@netlify/functions": "^7.0.0"
+  }
+}
